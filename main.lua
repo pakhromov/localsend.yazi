@@ -2,8 +2,8 @@
 
 local get_paths = ya.sync(function(_)
 	local paths = {}
-	for _, url in pairs(cx.active.selected) do
-		paths[#paths + 1] = tostring(url)
+	for _, file in pairs(cx.active.selected) do
+		paths[#paths + 1] = tostring(file.url)
 	end
 	if #paths == 0 then
 		local hovered = cx.active.current.hovered
